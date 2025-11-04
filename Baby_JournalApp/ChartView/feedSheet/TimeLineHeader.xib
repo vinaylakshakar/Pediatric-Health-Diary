@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Dosis-SemiBold.otf">
+            <string>Dosis-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="TimeLineHeader" customModule="Baby_JournalApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="40"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5Hi-Fk-Erc">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="40"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Today" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="s3h-qI-zw5">
+                            <rect key="frame" x="0.0" y="0.0" width="208" height="21"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="21" id="0Ie-9d-Sj3"/>
+                                <constraint firstAttribute="width" constant="208" id="Mf5-QW-hjj"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Dosis-SemiBold" family="Dosis" pointSize="16"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="s3h-qI-zw5" firstAttribute="centerY" secondItem="5Hi-Fk-Erc" secondAttribute="centerY" constant="-9.5" id="3yM-Gm-B4Y"/>
+                        <constraint firstItem="s3h-qI-zw5" firstAttribute="leading" secondItem="5Hi-Fk-Erc" secondAttribute="leading" id="CAK-IB-Xye"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="5Hi-Fk-Erc" secondAttribute="bottom" id="1Ki-kl-KwF"/>
+                <constraint firstAttribute="trailing" secondItem="5Hi-Fk-Erc" secondAttribute="trailing" id="5Cf-t2-BZs"/>
+                <constraint firstItem="5Hi-Fk-Erc" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="e2Z-Fb-24q"/>
+                <constraint firstItem="5Hi-Fk-Erc" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="udC-kT-5mj"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="dateLable" destination="s3h-qI-zw5" id="Ig8-jZ-GoU"/>
+            </connections>
+            <point key="canvasLocation" x="-146.37681159420291" y="49.553571428571423"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

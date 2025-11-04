@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>Likes to hand things to others as play </li>
+  <li>May have temper tantrums 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>May be afraid of strangers 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Shows affection to familiar people </li>
+  <li>Plays simple pretend, such as feeding a doll 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>May cling to caregivers in new situations </li>
+  <li>Points to show others something interesting </li>
+  <li>Explores alone but with parent close by </li>
+</ul>
+
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Says several single words 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Says and shakes head “no” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Points to show someone what he wants 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+<h2>Cognitive (learning, thinking, problem-solving)</h2>
+<ul>
+  <li>Knows what ordinary things are for; for example, telephone, brush, spoon </li>
+  <li>Points to get the attention of others </li>
+  <li>Shows interest in a doll or stuffed animal by pretending to feed </li>
+  <li>Points to one body part 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Scribbles on his own </li>
+  <li>Can follow 1-step verbal commands without any gestures; for example, sits when you say “sit down” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Walks alone 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>May walk up steps and run 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Pulls toys while walking 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Can help undress herself 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Drinks from a cup </li>
+  <li>Eats with a spoon </li>
+</ul>
+
+
+</body>
+</html>

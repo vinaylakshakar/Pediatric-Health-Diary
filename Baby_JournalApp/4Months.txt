@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>Smiles spontaneously, especially at people </li>
+  <li>Likes to play with people and might cry when playing stops 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Copies some movements and facial expressions, like smiling or frowning <img src="videoIcon.jpg">Video Icon</img> </li>
+<li>Language/Communication</li>
+<li>Begins to babble 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+<li>Babbles with expression and copies sounds he hears 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+<li>Cries in different ways to show hunger, pain, or being tired </li>
+</ul> 
+
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Lets you know if he is happy or sad </li>
+  <li>Responds to affection 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+<li>Reaches for toy with one hand </li>
+<li>Uses hands and eyes together, such as seeing a toy and reaching for it </li>
+<li>Follows moving things with eyes from side to side </li>
+<li>Watches faces closely </li>
+<li>Recognizes familiar people and things at a distance 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>  
+
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Holds head steady, unsupported</li>
+  <li>Pushes down on legs when feet are on a hard surface</li>
+  <li>May be able to roll over from tummy to back </li>
+  <li>Can hold a toy and shake it and swing at dangling toys </li>
+  <li>Brings hands to mouth 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Brings hands to mouth 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  </ul>  
+
+
+</body>
+</html>

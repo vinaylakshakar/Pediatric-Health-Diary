@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+h2 {
+  font-family: Poppins-Bold;
+  font-size: 15px;
+}
+ul {
+  font-family: Poppins-Regular;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>Copies adults and friends </li>
+  <li>Shows affection for friends without prompting </li>
+  <li>Takes turns in games 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Shows concern for crying friend </li>
+  <li>Understands the idea of “mine” and “his” or “hers” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Shows a wide range of emotions </li>
+  <li>Separates easily from mom and dad </li>
+  <li>May get upset with major changes in routine </li>
+  <li>Dresses and undresses self </li>
+</ul>
+<br><br>
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Follows instructions with 2 or 3 steps 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Can name most familiar things 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Understands words like “in,” “on,” and “under” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Says first name, age, and sex </li>
+  <li>Names a friend 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Says words like “I,” “me,” “we,” and “you” and some plurals (cars, dogs, cats) 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Talks well enough for strangers to understand most of the time 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Carries on a conversation using 2 to 3 sentences 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+<br><br>
+
+<h2>Cognitive (learning, thinking, problem-solving)</h2>
+<ul>
+  <li>Can work toys with buttons, levers, and moving parts </li>
+  <li>Plays make-believe with dolls, animals, and people </li>
+  <li>Does puzzles with 3 or 4 pieces </li>
+  <li>Understands what “two” means 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Copies a circle with pencil or crayon </li>
+  <li>Turns book pages one at a time </li>
+  <li>Builds towers of more than 6 blocks </li>
+  <li>Screws and unscrews jar lids or turns door handle </li>
+</ul>
+<br><br>
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Climbs well </li>
+  <li>Runs easily 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Pedals a tricycle (3-wheel bike) </li>
+  <li>Walks up and down stairs, one foot on each step </li>
+</ul>
+<br><br>
+
+</body>
+</html>

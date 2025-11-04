@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+
+<h2>Social and Emotiona</h2>
+<ul>
+  <li>Knows familiar faces and begins to know if someone is a stranger </li>
+  <li>Likes to play with others, especially parents </li>
+  <li>Responds to other people’s emotions and often seems happy 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Likes to look at self in a mirror </li>
+</ul>
+
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Responds to sounds by making sounds 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Strings vowels together when babbling (“ah,” “eh,” “oh”) and likes taking turns with parent while making sounds 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Responds to own name 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Makes sounds to show joy and displeasure 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Begins to say consonant sounds (jabbering with “m,” “b”) 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+<h2>Cognitive (learning, thinking, problem-solving)</h2>
+<ul>
+  <li>Looks around at things nearby 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Brings things to mouth </li>
+  <li>Shows curiosity about things and tries to get things that are out of reach </li>
+  <li>Begins to pass things from one hand to the other </li>
+</ul>
+
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Rolls over in both directions (front to back, back to front) 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Begins to sit without support </li>
+  <li>When standing, supports weight on legs and might bounce 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Rocks back and forth, sometimes crawling backward before moving forward 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+</body>
+</html>

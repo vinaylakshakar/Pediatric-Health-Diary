@@ -1,0 +1,6 @@
+framework module Pods_Baby_JournalApp {
+  umbrella header "Pods-Baby_JournalApp-umbrella.h"
+
+  export *
+  module * { export * }
+}

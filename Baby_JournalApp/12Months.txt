@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>Is shy or nervous with strangers 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Cries when mom or dad leaves 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Has favorite things and people  
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Shows fear in some situations 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Hands you a book when he wants to hear a story </li>
+  <li>Repeats sounds or actions to get attention 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Puts out arm or leg to help with dressing </li>
+  <li>Plays games such as “peek-a-boo” and “pat-a-cake” </li>
+</ul>
+
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Responds to simple spoken requests 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Uses simple gestures, like shaking head “no” or waving “bye-bye” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Makes sounds with changes in tone (sounds more like speech) 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Says “mama” and “dada” and exclamations like “uh-oh!” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Tries to say words you say 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+<h2>Cognitive (learning, thinking, problem-solving)</h2>
+<ul>
+  <li>Explores things in different ways, like shaking, banging, throwing 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Finds hidden things easily </li>
+  <li>Looks at the right picture or thing when it’s named 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Copies gestures </li>
+  <li>Starts to use things correctly; for example, drinks from a cup, brushes hair 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Bangs two things together 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Puts things in a container, takes things out of a container 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Lets things go without help 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Pokes with index (pointer) finger</li>
+  <li>Follows simple directions like “pick up the toy” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Gets to a sitting position without help </li>
+  <li>Pulls up to stand, walks holding on to furniture (“cruising”) 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>May take a few steps without holding on 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>May stand alone</li>
+</ul>
+
+
+</body>
+</html>

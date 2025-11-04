@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+h2 {
+  font-family: Poppins-Bold;
+  font-size: 15px;
+}
+ul {
+  font-family: Poppins-Regular;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>Enjoys doing new things 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Plays “Mom” and “Dad” </li>
+  <li>Is more and more creative with make-believe play 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Would rather play with other children than by himself 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Cooperates with other children</li>
+  <li>Often can’t tell what’s real and what’s make-believe 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Talks about what she likes and what she is interested in 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+<br><br>
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Knows some basic rules of grammar, such as correctly using “he” and “she” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Sings a song or says a poem from memory such as the “Itsy Bitsy Spider” or the “Wheels on the Bus” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Tells stories 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Can say first and last name</li>
+</ul>
+<br><br>
+
+<h2>Cognitive (learning, thinking, problem-solving)</h2>
+<ul>
+  <li>Names some colors and some numbers 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Understands the idea of counting 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Starts to understand time 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Remembers parts of a story 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Understands the idea of “same” and “different” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Draws a person with 2 to 4 body parts </li>
+  <li>Uses scissors </li>
+  <li>Starts to copy some capital letters 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Plays board or card games </li>
+  <li>Tells you what he thinks is going to happen next in a book 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+<br><br>
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Hops and stands on one foot up to 2 seconds </li>
+  <li>Catches a bounced ball most of the time </li>
+  <li>Pours, cuts with supervision, and mashes own food </li>
+</ul>
+<br><br>
+
+</body>
+</html>

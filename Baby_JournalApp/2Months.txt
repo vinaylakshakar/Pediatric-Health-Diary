@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>Begins to smile at people </li>
+  <li>Can briefly calm herself (may bring hands to mouth and suck on hand)</li>
+  <li>Tries to look at parent </li>
+</ul>  
+
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Coos, makes gurgling sounds 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Turns head toward sounds 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>  
+
+
+<h2>Cognitive (learning, thinking, problem-solving) </h2>
+<ul>
+  <li>Pays attention to faces </li>
+  <li>Begins to follow things with eyes and recognize people at a distance </li>
+  <li>Begins to act bored (cries, fussy) if activity doesn’t change 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul> 
+
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Can hold head up and begins to push up when lying on tummy </li>
+  <li>Makes smoother movements with arms and legs 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>  
+
+
+</body>
+</html>

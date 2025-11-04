@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17156" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17125"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-SemiBold.otf">
+            <string>Poppins-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="HeaderView" id="KGk-i7-Jjw" customClass="HeaderView" customModule="Baby_JournalApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="68"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="68"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ldj-gR-zO0">
+                        <rect key="frame" x="25" y="5" width="58" height="58"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Birth" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BM5-aI-4Nd">
+                                <rect key="frame" x="17" y="29" width="24" height="14"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="14" id="m4u-wZ-dko"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-SemiBold" family="Poppins" pointSize="10"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="newborn (1)" translatesAutoresizingMaskIntoConstraints="NO" id="LqZ-TX-Zz2">
+                                <rect key="frame" x="19" y="13" width="20" height="14"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="20" id="Cus-q1-uz6"/>
+                                    <constraint firstAttribute="height" constant="14" id="Ns1-MC-o1L"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" red="0.92549019607843142" green="0.92549019607843142" blue="0.92549019607843142" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="LqZ-TX-Zz2" firstAttribute="top" secondItem="Ldj-gR-zO0" secondAttribute="top" constant="13" id="4qH-Ch-GKG"/>
+                            <constraint firstAttribute="height" constant="58" id="RRT-G8-3Va"/>
+                            <constraint firstAttribute="width" constant="58" id="cYS-zs-WVq"/>
+                            <constraint firstItem="BM5-aI-4Nd" firstAttribute="top" secondItem="LqZ-TX-Zz2" secondAttribute="bottom" constant="2" id="giO-up-dpP"/>
+                            <constraint firstItem="LqZ-TX-Zz2" firstAttribute="centerX" secondItem="Ldj-gR-zO0" secondAttribute="centerX" id="ldC-Cr-gBa"/>
+                            <constraint firstItem="LqZ-TX-Zz2" firstAttribute="centerX" secondItem="BM5-aI-4Nd" secondAttribute="centerX" id="z5W-Xa-Gql"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadiusV">
+                                <real key="value" value="11"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="HepB" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0eA-PC-RkH">
+                        <rect key="frame" x="101" y="24" width="37.5" height="21"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="21" id="KQz-eJ-bJC"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Poppins-SemiBold" family="Poppins" pointSize="14"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="q8z-VQ-LBH">
+                        <rect key="frame" x="279" y="31" width="16" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="16" id="Kp3-nH-jJI"/>
+                            <constraint firstAttribute="height" constant="16" id="l82-1p-zAK"/>
+                        </constraints>
+                        <state key="normal" image="check_icon"/>
+                    </button>
+                </subviews>
+                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="Ldj-gR-zO0" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="25" id="LUb-Ye-2ng"/>
+                    <constraint firstItem="0eA-PC-RkH" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="24" id="SrP-Cn-nTK"/>
+                    <constraint firstAttribute="trailing" secondItem="q8z-VQ-LBH" secondAttribute="trailing" constant="25" id="VMF-DC-8Q7"/>
+                    <constraint firstItem="Ldj-gR-zO0" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="awg-EF-rzP"/>
+                    <constraint firstItem="0eA-PC-RkH" firstAttribute="leading" secondItem="Ldj-gR-zO0" secondAttribute="trailing" constant="18" id="evD-Y0-jaY"/>
+                    <constraint firstAttribute="bottom" secondItem="Ldj-gR-zO0" secondAttribute="bottom" constant="5" id="h7N-Gd-Y3d"/>
+                    <constraint firstItem="q8z-VQ-LBH" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="31" id="hJc-K0-pVE"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="add" destination="q8z-VQ-LBH" id="Wen-bh-RwW"/>
+                <outlet property="babybirthimage" destination="LqZ-TX-Zz2" id="uJR-Ud-8lk"/>
+                <outlet property="birthlbl" destination="BM5-aI-4Nd" id="bfK-Ts-mHG"/>
+                <outlet property="imageview" destination="Ldj-gR-zO0" id="58q-pB-qlo"/>
+            </connections>
+            <point key="canvasLocation" x="140.57971014492756" y="81.696428571428569"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="check_icon" width="15" height="10.5"/>
+        <image name="newborn (1)" width="20" height="13.5"/>
+    </resources>
+</document>

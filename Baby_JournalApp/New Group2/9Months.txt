@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+h2 {
+  font-family: Poppins-Bold;
+  font-size: 15px;
+}
+ul {
+  font-family: Poppins-Regular;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>May be afraid of strangers 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>May be clingy with familiar adults 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Has favorite toys 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+<br><br>
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Understands “no” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Makes a lot of different sounds like “mamamama” and “bababababa” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Copies sounds and gestures of others </li>
+  <li>Uses fingers to point at things </li>
+</ul>
+<br><br>
+
+<h2>Cognitive (learning, thinking, problem-solving)</h2>
+<ul>
+  <li>Watches the path of something as it falls 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Looks for things she sees you hide </li>
+  <li>Plays peek-a-boo 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Puts things in his mouth </li>
+  <li>Moves things smoothly from one hand to the other </li>
+  <li>Picks up things like cereal o’s between thumb and index finger </li>
+</ul>
+<br><br>
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Stands, holding on </li>
+  <li>Can get into sitting position 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Sits without support </li>
+  <li>Pulls to stand </li>
+  <li>Crawls 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+<br><br>
+
+</body>
+</html>

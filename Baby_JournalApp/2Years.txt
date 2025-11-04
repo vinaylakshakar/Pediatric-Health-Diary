@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+
+<h2>Social and Emotional</h2>
+<ul>
+  <li>Copies others, especially adults and older children </li>
+  <li>Gets excited when with other children </li>
+  <li>Shows more and more independence</li>
+  <li>Shows defiant behavior (doing what he has been told not to) 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Plays mainly beside other children, but is beginning to include other children, such as in chase games 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+<h2>Language/Communication</h2>
+<ul>
+  <li>Points to things or pictures when they are named 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Knows names of familiar people and body parts 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Says sentences with 2 to 4 words 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Follows simple instructions 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Repeats words overheard in conversation 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Points to things in a book </li>
+</ul>
+
+
+<h2>Cognitive (learning, thinking, problem-solving)</h2>
+<ul>
+  <li>Finds things even when hidden under two or three covers </li>
+  <li>Begins to sort shapes and colors </li>
+  <li>Completes sentences and rhymes in familiar books 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Plays simple make-believe games </li>
+  <li>Builds towers of 4 or more blocks </li>
+  <li>Might use one hand more than the other 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Follows two-step instructions such as “Pick up your shoes and put them in the closet.” 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Names items in a picture book such as a cat, bird, or dog 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+<h2>Movement/Physical Development</h2>
+<ul>
+  <li>Stands on tiptoe </li>
+  <li>Kicks a ball </li>
+  <li>Begins to run 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+  <li>Climbs onto and down from furniture without help </li>
+  <li>Walks up and down stairs holding on </li>
+  <li>Throws ball overhand </li>
+  <li>Makes or copies straight lines and circles 
+<img src="videoIcon.jpg">Video Icon</img> </li>
+</ul>
+
+
+</body>
+</html>

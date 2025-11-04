@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17156" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17125"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Medium.otf">
+            <string>Poppins-Medium</string>
+        </array>
+        <array key="Poppins-Regular.otf">
+            <string>Poppins-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="Footer" customModule="Baby_JournalApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="430"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hospital Born" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YrE-gz-is1">
+                    <rect key="frame" x="12" y="0.0" width="66" height="15"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="15" id="H7f-ad-jbN"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="10"/>
+                    <color key="textColor" red="0.38431372549999998" green="0.38431372549999998" blue="0.38431372549999998" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Apollo Multispeciality Hospital" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="UuT-mK-Fpc">
+                    <rect key="frame" x="12" y="19" width="359" height="22"/>
+                    <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                    <textInputTraits key="textInputTraits"/>
+                </textField>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="VBb-Ao-lLj">
+                    <rect key="frame" x="12" y="48.5" width="364" height="1"/>
+                    <color key="backgroundColor" red="0.86666666670000003" green="0.86666666670000003" blue="0.86666666670000003" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="KHs-2b-2hv"/>
+                    </constraints>
+                </view>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Blood Type" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gxN-uX-HCI">
+                    <rect key="frame" x="12" y="64" width="55" height="15"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="15" id="PVe-Gn-rqX"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="10"/>
+                    <color key="textColor" red="0.38431372549999998" green="0.38431372549999998" blue="0.38431372549999998" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="A Positive" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="39p-bd-6dS">
+                    <rect key="frame" x="12" y="83" width="364" height="22"/>
+                    <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                    <textInputTraits key="textInputTraits"/>
+                </textField>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wgc-tH-4CZ">
+                    <rect key="frame" x="12" y="112.5" width="359" height="1"/>
+                    <color key="backgroundColor" red="0.86666666670000003" green="0.86666666670000003" blue="0.86666666670000003" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="E3b-2F-HZj"/>
+                    </constraints>
+                </view>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Did you opt for the cord blood banking?" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Pqn-F5-hQY">
+                    <rect key="frame" x="12" y="131" width="279" height="17"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="17" id="vaw-ul-26d"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                    <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="vLW-dl-bF0">
+                    <rect key="frame" x="12" y="158" width="81" height="31"/>
+                    <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="30" id="zEG-8E-RLX"/>
+                    </constraints>
+                    <segments>
+                        <segment title="Yes"/>
+                        <segment title="No"/>
+                    </segments>
+                    <color key="selectedSegmentTintColor" red="0.70980392160000005" green="0.80000000000000004" blue="0.23137254900000001" alpha="1" colorSpace="calibratedRGB"/>
+                </segmentedControl>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Blood Type" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gN1-9M-Kns">
+                    <rect key="frame" x="12" y="205" width="55" height="15"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="15" id="WJq-fL-nap"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="10"/>
+                    <color key="textColor" red="0.38431372549999998" green="0.38431372549999998" blue="0.38431372549999998" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Sacramento. California" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="2Qx-Hc-NdD">
+                    <rect key="frame" x="12" y="224" width="364" height="22"/>
+                    <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                    <textInputTraits key="textInputTraits"/>
+                </textField>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="D5Z-ah-gae">
+                    <rect key="frame" x="12" y="253.5" width="364" height="1"/>
+                    <color key="backgroundColor" red="0.86666666670000003" green="0.86666666670000003" blue="0.86666666670000003" alpha="1" colorSpace="calibratedRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="WDN-2E-Cz1"/>
+                    </constraints>
+                </view>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Did you opt for the cord blood banking?" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fao-5s-kc2">
+                    <rect key="frame" x="12" y="273" width="279" height="18"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="18" id="ebe-KG-vZf"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                    <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="yj1-uk-GNt">
+                    <rect key="frame" x="12" y="302" width="131" height="31"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="30" id="7Y5-nG-vLe"/>
+                    </constraints>
+                    <segments>
+                        <segment title="First"/>
+                        <segment title="Second"/>
+                    </segments>
+                    <color key="selectedSegmentTintColor" red="0.70980392160000005" green="0.80000000000000004" blue="0.23137254900000001" alpha="1" colorSpace="calibratedRGB"/>
+                </segmentedControl>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Did you opt for the cord blood banking?" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="d09-FU-GkL">
+                    <rect key="frame" x="12" y="351" width="279" height="18"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="18" id="IXG-Iz-HWW"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                    <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="aDC-Pn-Fg3">
+                    <rect key="frame" x="12" y="380" width="157" height="31"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="30" id="GbQ-YR-SF3"/>
+                    </constraints>
+                    <segments>
+                        <segment title="Normal"/>
+                        <segment title="Abnormal"/>
+                    </segments>
+                    <color key="selectedSegmentTintColor" red="0.70980392160000005" green="0.80000000000000004" blue="0.23137254900000001" alpha="1" colorSpace="calibratedRGB"/>
+                </segmentedControl>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="UuT-mK-Fpc" firstAttribute="trailing" secondItem="VBb-Ao-lLj" secondAttribute="trailing" constant="-5" id="21B-qT-XXx"/>
+                <constraint firstItem="VBb-Ao-lLj" firstAttribute="leading" secondItem="UuT-mK-Fpc" secondAttribute="leading" id="2ap-mV-ZNJ"/>
+                <constraint firstItem="vLW-dl-bF0" firstAttribute="top" secondItem="Pqn-F5-hQY" secondAttribute="bottom" constant="10" id="53Q-HQ-kxr"/>
+                <constraint firstItem="39p-bd-6dS" firstAttribute="leading" secondItem="gxN-uX-HCI" secondAttribute="leading" id="5xX-CM-gIP"/>
+                <constraint firstItem="D5Z-ah-gae" firstAttribute="top" secondItem="2Qx-Hc-NdD" secondAttribute="bottom" constant="7.5" id="6gN-4C-cFB"/>
+                <constraint firstItem="fao-5s-kc2" firstAttribute="leading" secondItem="2Qx-Hc-NdD" secondAttribute="leading" id="CDa-fR-5ws"/>
+                <constraint firstItem="D5Z-ah-gae" firstAttribute="leading" secondItem="2Qx-Hc-NdD" secondAttribute="leading" id="CaK-u5-3jA"/>
+                <constraint firstItem="vLW-dl-bF0" firstAttribute="leading" secondItem="Pqn-F5-hQY" secondAttribute="leading" id="Etf-9y-g1d"/>
+                <constraint firstItem="UuT-mK-Fpc" firstAttribute="top" secondItem="YrE-gz-is1" secondAttribute="bottom" constant="4" id="Gbf-zm-sgg"/>
+                <constraint firstItem="gxN-uX-HCI" firstAttribute="top" secondItem="VBb-Ao-lLj" secondAttribute="bottom" constant="14.5" id="Iyd-7L-m8S"/>
+                <constraint firstItem="wgc-tH-4CZ" firstAttribute="trailing" secondItem="VBb-Ao-lLj" secondAttribute="trailing" constant="-5" id="J0a-0m-r8T"/>
+                <constraint firstItem="d09-FU-GkL" firstAttribute="top" secondItem="yj1-uk-GNt" secondAttribute="bottom" constant="19" id="KTt-vq-v1D"/>
+                <constraint firstItem="D5Z-ah-gae" firstAttribute="trailing" secondItem="2Qx-Hc-NdD" secondAttribute="trailing" id="Pm2-2I-jyI"/>
+                <constraint firstItem="Pqn-F5-hQY" firstAttribute="top" secondItem="wgc-tH-4CZ" secondAttribute="bottom" constant="17.5" id="PtE-La-q8i"/>
+                <constraint firstItem="gxN-uX-HCI" firstAttribute="leading" secondItem="UuT-mK-Fpc" secondAttribute="leading" id="QlG-vy-DbO"/>
+                <constraint firstItem="UuT-mK-Fpc" firstAttribute="leading" secondItem="YrE-gz-is1" secondAttribute="leading" id="WYw-6F-i9M"/>
+                <constraint firstItem="yj1-uk-GNt" firstAttribute="leading" secondItem="fao-5s-kc2" secondAttribute="leading" id="X5Y-vg-dNQ"/>
+                <constraint firstItem="aDC-Pn-Fg3" firstAttribute="leading" secondItem="d09-FU-GkL" secondAttribute="leading" id="ZAk-mk-pn5"/>
+                <constraint firstItem="Pqn-F5-hQY" firstAttribute="leading" secondItem="39p-bd-6dS" secondAttribute="leading" id="Zx6-DW-Vdy"/>
+                <constraint firstItem="VBb-Ao-lLj" firstAttribute="top" secondItem="UuT-mK-Fpc" secondAttribute="bottom" constant="7.5" id="bq5-xk-eP7"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="bottom" secondItem="aDC-Pn-Fg3" secondAttribute="bottom" constant="20" id="cYY-lv-uLw"/>
+                <constraint firstItem="39p-bd-6dS" firstAttribute="trailing" secondItem="UuT-mK-Fpc" secondAttribute="trailing" constant="5" id="dwH-Ik-7iL"/>
+                <constraint firstItem="yj1-uk-GNt" firstAttribute="top" secondItem="fao-5s-kc2" secondAttribute="bottom" constant="11" id="ffk-tp-NUw"/>
+                <constraint firstItem="2Qx-Hc-NdD" firstAttribute="trailing" secondItem="39p-bd-6dS" secondAttribute="trailing" id="fmx-6n-k3l"/>
+                <constraint firstItem="wgc-tH-4CZ" firstAttribute="top" secondItem="39p-bd-6dS" secondAttribute="bottom" constant="7.5" id="gm3-6C-2ck"/>
+                <constraint firstItem="2Qx-Hc-NdD" firstAttribute="leading" secondItem="39p-bd-6dS" secondAttribute="leading" id="hSd-yx-Axe"/>
+                <constraint firstItem="wgc-tH-4CZ" firstAttribute="leading" secondItem="39p-bd-6dS" secondAttribute="leading" id="hzk-o5-HWT"/>
+                <constraint firstItem="aDC-Pn-Fg3" firstAttribute="top" secondItem="d09-FU-GkL" secondAttribute="bottom" constant="11" id="jn7-vw-k6C"/>
+                <constraint firstItem="2Qx-Hc-NdD" firstAttribute="leading" secondItem="gN1-9M-Kns" secondAttribute="leading" id="kcV-Rh-MJ1"/>
+                <constraint firstItem="fao-5s-kc2" firstAttribute="top" secondItem="D5Z-ah-gae" secondAttribute="bottom" constant="18.5" id="mAf-x1-iY4"/>
+                <constraint firstItem="YrE-gz-is1" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="mHc-94-Zd1"/>
+                <constraint firstItem="2Qx-Hc-NdD" firstAttribute="top" secondItem="gN1-9M-Kns" secondAttribute="bottom" constant="4" id="nZg-iI-oJt"/>
+                <constraint firstItem="YrE-gz-is1" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="12" id="qaX-DO-Aak"/>
+                <constraint firstItem="39p-bd-6dS" firstAttribute="top" secondItem="gxN-uX-HCI" secondAttribute="bottom" constant="4" id="vDj-eg-bTl"/>
+                <constraint firstItem="gN1-9M-Kns" firstAttribute="top" secondItem="vLW-dl-bF0" secondAttribute="bottom" constant="17" id="y74-DD-VE1"/>
+                <constraint firstItem="d09-FU-GkL" firstAttribute="leading" secondItem="fao-5s-kc2" secondAttribute="leading" id="yl7-i6-Byz"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="VBb-Ao-lLj" secondAttribute="trailing" constant="38" id="yn6-7w-nj3"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="191.30434782608697" y="-70.982142857142847"/>
+        </view>
+    </objects>
+</document>

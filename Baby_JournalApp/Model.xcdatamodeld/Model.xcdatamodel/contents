@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="17709" systemVersion="20C69" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="BreastFeeding" representedClassName="BreastFeeding" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="breastfeed_date" optional="YES" attributeType="String"/>
+        <attribute name="breastfeed_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="breastfeed_note" optional="YES" attributeType="String"/>
+        <attribute name="breastfeed_time" optional="YES" attributeType="String"/>
+        <attribute name="left_breast_time" optional="YES" attributeType="String"/>
+        <attribute name="right_breast_time" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Contacts" representedClassName="Contacts" syncable="YES" codeGenerationType="class">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="contact_address" optional="YES" attributeType="String"/>
+        <attribute name="contact_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="contact_name" optional="YES" attributeType="String"/>
+        <attribute name="contact_phone" optional="YES" attributeType="String"/>
+        <attribute name="contact_type" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Diaper" representedClassName="Diaper" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="diaper_color" optional="YES" attributeType="String"/>
+        <attribute name="diaper_consistency" optional="YES" attributeType="String"/>
+        <attribute name="diaper_date" optional="YES" attributeType="String"/>
+        <attribute name="diaper_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="diaper_time" optional="YES" attributeType="String"/>
+        <attribute name="diaper_type" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Event" representedClassName="Event" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="event_Date" optional="YES" attributeType="String"/>
+        <attribute name="event_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="event_Image" optional="YES" attributeType="String"/>
+        <attribute name="event_Time" optional="YES" attributeType="String"/>
+        <attribute name="event_Title" optional="YES" attributeType="String"/>
+        <attribute name="event_Video" optional="YES" attributeType="String"/>
+        <attribute name="isVideoEvent" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="Event_Gallery" representedClassName="Event_Gallery" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="event_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="gallery_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="gallery_Image" optional="YES" attributeType="String"/>
+        <attribute name="gallery_Video" optional="YES" attributeType="String"/>
+        <attribute name="isVideoSelected" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="Feeding" representedClassName="Feeding" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="feeding_date" optional="YES" attributeType="String"/>
+        <attribute name="feeding_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="feeding_note" optional="YES" attributeType="String"/>
+        <attribute name="feeding_source" optional="YES" attributeType="String"/>
+        <attribute name="feeding_time" optional="YES" attributeType="String"/>
+        <attribute name="feeding_type" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Growth_head" representedClassName="Growth_head" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="growth_head_date" optional="YES" attributeType="String"/>
+        <attribute name="growth_head_height_cm" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="growth_head_height_inc" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="head_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="isLength_cm" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="Growth_height" representedClassName="Growth_height" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="growth_date_height" optional="YES" attributeType="String"/>
+        <attribute name="growth_length_cm" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="growth_length_inc" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="height_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="isLength_cm" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="Growth_weight" representedClassName="Growth_weight" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="growth_date_weight" optional="YES" attributeType="String"/>
+        <attribute name="growth_weight_kg" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="growth_weight_lbs" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="isWeight_kg" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="weight_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="Medication" representedClassName="Medication" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="medication_Date" optional="YES" attributeType="String"/>
+        <attribute name="medication_Dosage" optional="YES" attributeType="String"/>
+        <attribute name="medication_Id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="medication_Name" optional="YES" attributeType="String"/>
+        <attribute name="medication_Note" optional="YES" attributeType="String"/>
+        <attribute name="medication_Time" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Onboarding" representedClassName="Onboarding" syncable="YES">
+        <attribute name="baby_birthCertificateImage" optional="YES" attributeType="String"/>
+        <attribute name="baby_Circumference_cm" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="baby_Circumference_inc" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="baby_footPrintImage" optional="YES" attributeType="String"/>
+        <attribute name="baby_headCircumference" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="baby_length_cm" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="baby_length_inch" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="baby_name" optional="YES" attributeType="String"/>
+        <attribute name="baby_profileImage" optional="YES" attributeType="String"/>
+        <attribute name="birth_date" optional="YES" attributeType="String"/>
+        <attribute name="birth_mode" optional="YES" attributeType="String"/>
+        <attribute name="birth_time" optional="YES" attributeType="String"/>
+        <attribute name="birth_weight_kg" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="birth_weight_lbs" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="blood_bank_location" optional="YES" attributeType="String"/>
+        <attribute name="blood_type" optional="YES" attributeType="String"/>
+        <attribute name="born_hospital" optional="YES" attributeType="String"/>
+        <attribute name="is_normal_for_NewBornScreen" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="is_opt_for_card_bloodBanking" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="is_passed_for_HearingScreening" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="isCircumference_cm" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="isLength_cm" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="isWeight_kg" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="sex" optional="YES" attributeType="String"/>
+        <relationship name="event" optional="YES" toMany="YES" deletionRule="Cascade" destinationEntity="Event"/>
+    </entity>
+    <entity name="OtherVisit" representedClassName="OtherVisit" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="isWeight_kg" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="newVisit_Image" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_age_Months" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_BP" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_followup_Date" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_HR" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="visitInfo_Notes" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_PediatricianName" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_PO" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_reason_for_Visit" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_RR" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_Temperature" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_visit_Date" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_visit_Time" optional="YES" attributeType="String"/>
+        <attribute name="visitInfo_weight_kg" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="visitInfo_weight_lbs" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+    </entity>
+    <entity name="Pumping" representedClassName="Pumping" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="pumping_date" optional="YES" attributeType="String"/>
+        <attribute name="pumping_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="pumping_left" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="pumping_note" optional="YES" attributeType="String"/>
+        <attribute name="pumping_right" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="pumping_time" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="SignIn" representedClassName="SignIn" syncable="YES" codeGenerationType="class">
+        <attribute name="email" optional="YES" attributeType="String"/>
+        <attribute name="user_image" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Sleep_Session" representedClassName="Sleep_Session" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="sleep_date" optional="YES" attributeType="String"/>
+        <attribute name="sleep_end_time" optional="YES" attributeType="String"/>
+        <attribute name="sleep_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="sleep_position" optional="YES" attributeType="String"/>
+        <attribute name="sleep_start_time" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="Vaccination" representedClassName="Vaccination" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="timeStamp" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="vaccine_Date" optional="YES" attributeType="String"/>
+        <attribute name="vaccine_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="vaccine_Title" optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="WellnessVisit" representedClassName="WellnessVisit" syncable="YES">
+        <attribute name="baby_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="isWeight_kg" optional="YES" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="wellness_id" optional="YES" attributeType="Integer 64" defaultValueString="0" usesScalarValueType="YES"/>
+        <attribute name="wellness_newVisit_Date" optional="YES" attributeType="String"/>
+        <attribute name="wellness_newVisit_FollowUpVisitDate" optional="YES" attributeType="String"/>
+        <attribute name="wellness_newVisit_Image" optional="YES" attributeType="String"/>
+        <attribute name="wellness_newVisit_Notes" optional="YES" attributeType="String"/>
+        <attribute name="wellness_newVisit_PediatricianName" optional="YES" attributeType="String"/>
+        <attribute name="wellness_newVisit_ReasonForVisit" optional="YES" attributeType="String"/>
+        <attribute name="wellness_visitInfo_Age_Months" optional="YES" attributeType="String"/>
+        <attribute name="wellness_VisitInfo_BP" optional="YES" attributeType="String"/>
+        <attribute name="wellness_visitInfo_HR" optional="YES" attributeType="String"/>
+        <attribute name="wellness_visitInfo_PO" optional="YES" attributeType="String"/>
+        <attribute name="wellness_visitInfo_RR" optional="YES" attributeType="String"/>
+        <attribute name="wellness_visitInfo_Temperature" optional="YES" attributeType="String"/>
+        <attribute name="wellness_visitInfo_time" optional="YES" attributeType="String"/>
+        <attribute name="wellness_VisitInfo_weight_kg" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+        <attribute name="wellness_VisitInfo_weight_lbs" optional="YES" attributeType="Float" defaultValueString="0.0" usesScalarValueType="YES"/>
+    </entity>
+    <elements>
+        <element name="BreastFeeding" positionX="-126" positionY="126" width="128" height="134"/>
+        <element name="Contacts" positionX="-126" positionY="126" width="128" height="119"/>
+        <element name="Diaper" positionX="-90" positionY="162" width="128" height="148"/>
+        <element name="Event" positionX="-457.8862915039062" positionY="-1658.184585571289" width="128" height="163"/>
+        <element name="Event_Gallery" positionX="-288" positionY="-1494" width="128" height="119"/>
+        <element name="Feeding" positionX="-126" positionY="126" width="128" height="148"/>
+        <element name="Growth_head" positionX="-99" positionY="153" width="128" height="133"/>
+        <element name="Growth_height" positionX="-117" positionY="135" width="128" height="119"/>
+        <element name="Growth_weight" positionX="-108" positionY="144" width="128" height="133"/>
+        <element name="Medication" positionX="-99" positionY="153" width="128" height="148"/>
+        <element name="Onboarding" positionX="-139.78076171875" positionY="-1529.985076904297" width="128" height="419"/>
+        <element name="OtherVisit" positionX="-277.792236328125" positionY="131.1624755859375" width="128" height="313"/>
+        <element name="Pumping" positionX="-495.5470581054688" positionY="103.2055969238281" width="128" height="134"/>
+        <element name="SignIn" positionX="-203.3671875" positionY="-30.8671875" width="128" height="59"/>
+        <element name="Sleep_Session" positionX="-81" positionY="171" width="128" height="133"/>
+        <element name="Vaccination" positionX="-90" positionY="162" width="128" height="104"/>
+        <element name="WellnessVisit" positionX="-108" positionY="144" width="128" height="313"/>
+    </elements>
+</model>
